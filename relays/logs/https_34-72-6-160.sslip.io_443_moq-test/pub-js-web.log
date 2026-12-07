@@ -1,0 +1,22 @@
+publishing smoke-js-web-4389-5150.hang (fake camera, vite) to https://34-72-6-160.sslip.io:443/moq-test
+[page] negotiated protocol: moq-lite-06
+[page] https://34-72-6-160.sslip.io:443 connected via WebTransport
+[page] https://34-72-6-160.sslip.io:443 negotiated ALPN: moq-lite-06
+[page] announce: prefix=
+[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
+[page] announce: broadcast=smoke-js-web-4389-5150.hang active=true identity=d3f9081fa59bd5b7bba43e1504a5bf87
+[page] track info: broadcast=smoke-js-web-4389-5150.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4389-5150.hang track=catalog.json
+[page] subscribe update: broadcast=smoke-js-web-4389-5150.hang track=catalog.json
+[page] track info: broadcast=smoke-js-web-4389-5150.hang track=video
+[page] track info: broadcast=smoke-js-web-4389-5150.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4389-5150.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4389-5150.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4389-5150.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4389-5150.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4389-5150.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4389-5150.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4389-5150.hang track=audio
+[page] publish error: broadcast=smoke-js-web-4389-5150.hang track=video error=remote error: 1
+[page] publish error: broadcast=smoke-js-web-4389-5150.hang track=catalog.json error=remote error: 1
+[page] publish error: broadcast=smoke-js-web-4389-5150.hang track=audio error=The stream was aborted by the remote server
