@@ -1,10 +1,10 @@
-[2m2026-12-07T22:00:30.930867Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m2458924649819791
-[2m2026-12-07T22:00:30.937911Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-07T22:00:30.937929Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-07T22:00:30.938067Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-07T22:00:30.938133Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0me0f1b6be5ce5da9d3d392991d6c27b92
-[2m2026-12-07T22:00:30.938280Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev
-[2m2026-12-07T22:00:31.022020Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-07T22:00:31.022046Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-07T22:00:35.096940Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
+[2m2026-12-08T20:04:48.155787Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m1531977030499233
+[2m2026-12-08T20:04:48.161277Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-08T20:04:48.161293Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-08T20:04:48.161465Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-08T20:04:48.161607Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev
+[2m2026-12-08T20:04:48.167367Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0mf15b41fa7933165a9efbf0daed032e60
+[2m2026-12-08T20:04:48.276792Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-08T20:04:48.276815Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-08T20:04:52.341871Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
 Error: Broken pipe (os error 32)

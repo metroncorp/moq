@@ -5,179 +5,179 @@
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=10348 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 631184 precedes prior object 663845 in group 67142)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=10347 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 666742 precedes prior object 698684 in group 62894)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 631184 precedes prior object 663845 in group 67142)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 631184 precedes prior object 663845 in group 67142)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 666742 precedes prior object 698684 in group 62894)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 666742 precedes prior object 698684 in group 62894)
 [page] negotiated protocol: moqt-22
 [page] https://moq-relay.red5.net:4433 connected via WebTransport
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=10348 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 761668 precedes prior object 793935 in group 1015687)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=10347 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 698259 precedes prior object 730011 in group 1015243)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 761668 precedes prior object 793935 in group 1015687)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 761668 precedes prior object 793935 in group 1015687)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 698259 precedes prior object 730011 in group 1015243)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 698259 precedes prior object 730011 in group 1015243)
 [page] negotiated protocol: moqt-22
 [page] https://moq-relay.red5.net:4433 connected via WebTransport
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=13201 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 126953 precedes prior object 158679 in group 2920295)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=13204 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 698364 precedes prior object 730164 in group 2919987)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 126953 precedes prior object 158679 in group 2920295)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 126953 precedes prior object 158679 in group 2920295)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 698364 precedes prior object 730164 in group 2919987)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 698364 precedes prior object 730164 in group 2919987)
 [page] negotiated protocol: moqt-22
 [page] https://moq-relay.red5.net:4433 connected via WebTransport
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=14153 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 762028 precedes prior object 793761 in group 5777461)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=14157 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 412598 precedes prior object 444444 in group 5777073)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 762028 precedes prior object 793761 in group 5777461)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 762028 precedes prior object 793761 in group 5777461)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 412598 precedes prior object 444444 in group 5777073)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 412598 precedes prior object 444444 in group 5777073)
 [page] negotiated protocol: moqt-22
 [page] https://moq-relay.red5.net:4433 connected via WebTransport
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=19856 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 466568 precedes prior object 499926 in group 9575954)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=14157 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 874631 precedes prior object 874632 in group 8634295)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 466568 precedes prior object 499926 in group 9575954)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 466568 precedes prior object 499926 in group 9575954)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 874631 precedes prior object 874632 in group 8634295)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 874631 precedes prior object 874632 in group 8634295)
 [page] negotiated protocol: moqt-22
 [page] https://moq-relay.red5.net:4433 connected via WebTransport
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=21856 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 566681 precedes prior object 600000 in group 13575905)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=22860 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 699879 precedes prior object 733223 in group 12575625)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 566681 precedes prior object 600000 in group 13575905)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 566681 precedes prior object 600000 in group 13575905)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 699879 precedes prior object 733223 in group 12575625)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 699879 precedes prior object 733223 in group 12575625)
 [page] negotiated protocol: moqt-22
 [page] https://moq-relay.red5.net:4433 connected via WebTransport
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=21856 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 800011 precedes prior object 833284 in group 17576097)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=22860 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 733375 precedes prior object 766670 in group 15575563)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 800011 precedes prior object 833284 in group 17576097)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 800011 precedes prior object 833284 in group 17576097)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 733375 precedes prior object 766670 in group 15575563)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 733375 precedes prior object 766670 in group 15575563)
 [page] negotiated protocol: moqt-22
 [page] https://moq-relay.red5.net:4433 connected via WebTransport
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=21856 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 233401 precedes prior object 267013 in group 21575908)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=22860 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 599682 precedes prior object 632981 in group 20575821)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 233401 precedes prior object 267013 in group 21575908)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 233401 precedes prior object 267013 in group 21575908)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 599682 precedes prior object 632981 in group 20575821)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 599682 precedes prior object 632981 in group 20575821)
 [page] negotiated protocol: moqt-22
 [page] https://moq-relay.red5.net:4433 connected via WebTransport
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=21856 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 933137 precedes prior object 933138 in group 24576134)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=22860 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 233281 precedes prior object 266636 in group 25575562)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 933137 precedes prior object 933138 in group 24576134)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 933137 precedes prior object 933138 in group 24576134)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 233281 precedes prior object 266636 in group 25575562)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 233281 precedes prior object 266636 in group 25575562)
 [page] negotiated protocol: moqt-22
 [page] https://moq-relay.red5.net:4433 connected via WebTransport
 [page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json
-[page] received catalog hang smoke-rust-4389-29704.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] join head: group=21856 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 833407 precedes prior object 866618 in group 28575957)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json
+[page] received catalog hang smoke-rust-4406-25571.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] join head: group=22860 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3
+[page] connection closed, reconnecting: remote error: 3 (FETCH object 733452 precedes prior object 767133 in group 29575562)
 [page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4389-29704.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4389-29704.hang track=catalog.json error=remote error: 3 (FETCH object 833407 precedes prior object 866618 in group 28575957)
-[page] subscribe error: id=4 broadcast=smoke-rust-4389-29704.hang track=0.avc3 error=remote error: 3 (FETCH object 833407 precedes prior object 866618 in group 28575957)
-decoded 0 frames from smoke-rust-4389-29704.hang (vite)
+[page] announced: broadcast=smoke-rust-4406-25571.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4406-25571.hang track=catalog.json error=remote error: 3 (FETCH object 733452 precedes prior object 767133 in group 29575562)
+[page] subscribe error: id=4 broadcast=smoke-rust-4406-25571.hang track=0.avc3 error=remote error: 3 (FETCH object 733452 precedes prior object 767133 in group 29575562)
+decoded 0 frames from smoke-rust-4406-25571.hang (vite)
